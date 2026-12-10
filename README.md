@@ -21,7 +21,7 @@
 | 🏥 | **Hospital-grade web platforms** | WardFlow + GL Command Center (~35K LOC) delivered in a 4-month contract — RBAC, audit trails, PDPA breach clocks, purple-teamed with evidence |
 | 🫀 | **Clinical AI research & assurance** | Cardio Echo Suite (7 services) + Provar, a deterministic red-team harness with hash-chained evidence packs |
 | 🧬 | **Genomic evidence engines** | CardioGenome XR — 9 FastAPI services, ESM-2 backbone, leakage-safe time-split evals, CI-gated |
-| 📡 | **IoT & embedded** | ESP32 photobioreactor: threshold control loop, dual-cloud telemetry, Pandas time-series analysis |
+| 📡 | **IoT & embedded** | ESP32 photobioreactor, open-sourced: threshold control, dual-cloud telemetry, **61 % CO₂ removal in 60 minutes** |
 
 > **Principle:** every number I publish is reproducible from the repo — measured, gated in CI, and documented in each project's evidence file.
 
@@ -35,6 +35,7 @@
 | 🫀 [**Cardio Echo Suite**](https://github.com/Dalfino/cardio-echo-suite) | 7-service cardiac-AI platform; per-EF-range ensemble at **4.62 EF-point MAE** on 1,277 public videos |
 | 🏕 [**One-Command Hospital**](https://github.com/Dalfino/one-command-hospital) | Standards-native guideline copilot — OpenEMR + FHIR + on-prem LLM; zero PHI to the model, air-gapped by design |
 | 🎓 [**OpenRisk Academy**](https://github.com/Dalfino/openrisk-academy) | Free financial-risk education platform — FRM, CFA, 10+ certification tracks |
+| 📡 [**IoT Photobioreactor**](https://github.com/Dalfino/iot-photobioreactor) | ESP32 closed-loop CO₂ sequestration from my FYP — 61 % removal in 60 minutes, firmware + cloud released |
 
 ## 📊 GitHub stats
 
