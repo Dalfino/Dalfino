@@ -39,20 +39,14 @@
 ## 📊 GitHub stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Dalfino&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" height="165" alt="stats">
+  <img src="https://github-readme-stats-liard-five.vercel.app/api?username=Dalfino&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" height="165" alt="stats">
   <img src="https://streak-stats.demolab.com?user=Dalfino&theme=tokyonight&hide_border=true&locale=en" height="165" alt="streak">
 </p>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/top-langs/?username=Dalfino&layout=compact&theme=tokyonight&hide_border=true&langs_count=10" height="150" alt="languages">
-</p>
+### 🐍 Contribution graph
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Dalfino&theme=tokyonight&no-frame=true&row=2&column=4&margin-w=8" alt="trophies">
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Dalfino&theme=tokyo-night&hide_border=true&area=true&height=280" alt="activity">
+  <img src="https://raw.githubusercontent.com/Dalfino/Dalfino/output/github-contribution-grid-snake.svg" width="100%" alt="snake">
 </p>
 
 ## 📫 Reach me
