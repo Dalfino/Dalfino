@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 400" width="1600" height="400" role="img" aria-label="Conquering the pinnacle">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0b1026"/>
+      <stop offset="0.42" stop-color="#3b2a7a"/>
+      <stop offset="0.68" stop-color="#a855f7"/>
+      <stop offset="0.86" stop-color="#fb7185"/>
+      <stop offset="1" stop-color="#fdba74"/>
+    </linearGradient>
+    <linearGradient id="snow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.55" stop-color="#e8eef7"/>
+      <stop offset="1" stop-color="#b9c6dd"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#fff7ed" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#fff7ed" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="6"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="400" fill="url(#sky)"/>
+
+  <!-- stars -->
+  <circle cx="936" cy="153" r="1.8" fill="#ffffff"><animate attributeName="opacity" values="0.15;1;0.15" dur="4.1s" begin="0.9s" repeatCount="indefinite"/></circle>
+<circle cx="935" cy="140" r="1.8" fill="#ffffff" opacity="0.55"/>
+<circle cx="388" cy="141" r="1.4" fill="#ffffff" opacity="0.55"/>
+<circle cx="202" cy="124" r="1.2" fill="#ffffff" opacity="0.55"/>
+<circle cx="1113" cy="172" r="0.9" fill="#ffffff"><animate attributeName="opacity" values="0.15;1;0.15" dur="2.9s" begin="1.8s" repeatCount="indefinite"/></circle>
+<circle cx="937" cy="167" r="1.6" fill="#ffffff" opacity="0.55"/>
+<circle cx="1092" cy="26" r="0.9" fill="#ffffff" opacity="0.55"/>
+<circle cx="505" cy="163" r="0.8" fill="#ffffff"><animate attributeName="opacity" values="0.15;1;0.15" dur="4.4s" begin="0.5s" repeatCount="indefinite"/></circle>
+<circle cx="678" cy="122" r="1.5" fill="#ffffff" opacity="0.55"/>
+<circle cx="1073" cy="69" r="1.6" fill="#ffffff"><animate attributeName="opacity" values="0.15;1;0.15" dur="4.1s" begin="1.7s" repeatCount="indefinite"/></circle>
+<circle cx="19" cy="31" r="1.3" fill="#ffffff" opacity="0.55"/>
+<circle cx="843" cy="151" r="2.0" fill="#ffffff" opacity="0.55"/>
+<circle cx="1459" cy="75" r="1.2" fill="#ffffff" opacity="0.55"/>
+<circle cx="1060" cy="83" r="0.8" fill="#ffffff" opacity="0.55"/>
+<circle cx="830" cy="37" r="1.8" fill="#ffffff"><animate attributeName="opacity" values="0.15;1;0.15" dur="4.3s" begin="1.2s" repeatCount="indefinite"/></circle>
+<circle cx="146" cy="14" r="1.8" fill="#ffffff" opacity="0.55"/>
+<circle cx="447" cy="63" r="1.9" fill="#ffffff" opacity="0.55"/>
+<circle cx="972" cy="106" r="2.0" fill="#ffffff"><animate attributeName="opacity" values="0.15;1;0.15" dur="3.6s" begin="0.2s" repeatCount="indefinite"/></circle>
+<circle cx="869" cy="28" r="1.5" fill="#ffffff" opacity="0.55"/>
+<circle cx="1392" cy="79" r="1.2" fill="#ffffff" opacity="0.55"/>
+<circle cx="691" cy="13" r="2.0" fill="#ffffff" opacity="0.55"/>
+<circle cx="285" cy="73" r="1.6" fill="#ffffff" opacity="0.55"/>
+<circle cx="132" cy="129" r="1.8" fill="#ffffff" opacity="0.55"/>
+<circle cx="1406" cy="153" r="1.0" fill="#ffffff" opacity="0.55"/>
+<circle cx="1508" cy="43" r="1.3" fill="#ffffff"><animate attributeName="opacity" values="0.15;1;0.15" dur="2.3s" begin="0.3s" repeatCount="indefinite"/></circle>
+<circle cx="248" cy="111" r="1.3" fill="#ffffff" opacity="0.55"/>
+<circle cx="10" cy="79" r="1.8" fill="#ffffff" opacity="0.55"/>
+<circle cx="50" cy="63" r="1.0" fill="#ffffff" opacity="0.55"/>
+<circle cx="96" cy="47" r="1.1" fill="#ffffff" opacity="0.55"/>
+<circle cx="29" cy="166" r="1.2" fill="#ffffff" opacity="0.55"/>
+<circle cx="800" cy="28" r="0.9" fill="#ffffff" opacity="0.55"/>
+<circle cx="1203" cy="172" r="1.1" fill="#ffffff" opacity="0.55"/>
+<circle cx="771" cy="169" r="1.3" fill="#ffffff"><animate attributeName="opacity" values="0.15;1;0.15" dur="3.7s" begin="0.8s" repeatCount="indefinite"/></circle>
+<circle cx="1186" cy="44" r="1.8" fill="#ffffff" opacity="0.55"/>
+
+  <!-- sun glow behind the range -->
+  <ellipse cx="800" cy="330" rx="420" ry="120" fill="url(#glow)"/>
+
+  <!-- back range -->
+  <path d="M0,400 L0,308 L150,238 L300,315 L450,255 L600,335 L760,275 L920,345 L1080,262 L1230,325 L1380,272 L1520,335 L1600,292 L1600,400 Z"
+        fill="#2e1065" opacity="0.82"/>
+
+  <!-- side peaks -->
+  <path d="M400,400 L560,248 L720,400 Z" fill="url(#snow)" opacity="0.96"/>
+  <path d="M560,248 L720,400 L560,400 Z" fill="#64748b" opacity="0.30"/>
+  <path d="M980,400 L1130,238 L1280,400 Z" fill="url(#snow)" opacity="0.96"/>
+  <path d="M1130,238 L1280,400 L1130,400 Z" fill="#64748b" opacity="0.30"/>
+
+  <!-- main pinnacle -->
+  <path d="M630,400 L800,205 L970,400 Z" fill="url(#snow)"/>
+  <path d="M800,205 L970,400 L800,400 Z" fill="#64748b" opacity="0.32"/>
+  <path d="M800,205 L776,262 L800,248 L820,264 Z" fill="#f8fafc"/>
+
+  <!-- summit flag -->
+  <line x1="800" y1="205" x2="800" y2="170" stroke="#f8fafc" stroke-width="3"/>
+  <path d="M800,170 L838,180 L800,191 Z" fill="#fb7185">
+    <animateTransform attributeName="transform" type="rotate"
+      values="0 800 180; 5 800 180; 0 800 180; -3 800 180; 0 800 180"
+      dur="3.4s" repeatCount="indefinite"/>
+  </path>
+
+  <!-- drifting mist -->
+  <g opacity="0.14">
+    <ellipse cx="760" cy="392" rx="920" ry="30" fill="#ffffff">
+      <animateTransform attributeName="transform" type="translate"
+        values="-50 0; 50 0; -50 0" dur="16s" repeatCount="indefinite"/>
+    </ellipse>
+  </g>
+
+  <!-- headline -->
+  <text x="800" y="86" text-anchor="middle" font-family="Verdana, DejaVu Sans, sans-serif"
+        font-size="56" font-weight="bold" letter-spacing="6" fill="#0b1026" opacity="0.35"
+        filter="url(#soft)" transform="translate(0,4)">CONQUERING THE PINNACLE</text>
+  <text x="800" y="86" text-anchor="middle" font-family="Verdana, DejaVu Sans, sans-serif"
+        font-size="56" font-weight="bold" letter-spacing="6" fill="#ffffff">CONQUERING THE PINNACLE</text>
+
+  <!-- Balzac quote -->
+  <text x="800" y="136" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif"
+        font-size="23" font-style="italic" fill="#fdf2f8">There is no such thing as great talent
+        without great willpower. — Honoré de Balzac</text>
+</svg>

@@ -1,7 +1,7 @@
 <h1 align="center">AMINURHAKIM MOHD FUAD</h1>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=170&section=header&text=LET%27S%20EXPLORE%20%26amp%3B%20CLIMB%20THE%20PINNACLE&fontSize=27&fontColor=ffffff&animation=twinkling&desc=same%20brain%2C%20new%20playgrounds&descSize=15&descAlignY=58" width="100%" alt="banner">
+  <img src="assets/banner.svg" width="100%" alt="Conquering the pinnacle — banner">
 </p>
 
 <p align="center">
