@@ -1,7 +1,7 @@
 <h1 align="center">AMINURHAKIM MOHD FUAD</h1>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=170&section=header&text=IT%20GRADUATE%20·%20BUILDER&fontSize=30&fontColor=ffffff&animation=twinkling&desc=firmware%20→%20web%20→%20data%20→%20AI%20—%20complete%20systems%2C%20end%20to%20end&descSize=15&descAlignY=68" width="100%" alt="banner">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=170&section=header&text=LET%27S%20EXPLORE%20%26%20CLIMB%20THE%20PINNACLE&fontSize=27&fontColor=ffffff&animation=twinkling&desc=same%20brain%2C%20new%20playgrounds&descSize=14&descAlignY=68" width="100%" alt="banner">
 </p>
 
 <p align="center">
@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&pause=1200&color=58A6FF&center=true&vCenter=true&width=760&lines=Two+hospital+platforms+shipped+solo+in+a+4-month+contract;Cardiac-AI+ensemble+at+4.62+EF-point+error+on+1%2C277+videos;Closed-loop+ESP32+photobioreactor+cut+CO%E2%82%82+550+%E2%86%92+213+ppm;Prove+it+before+you+deploy+it." alt="typing">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&pause=1200&color=58A6FF&center=true&vCenter=true&width=760&lines=exploring+every+niche+in+IT%3A;crypto+%C2%B7+IoT+%C2%B7+quant+%C2%B7+AI+%C2%B7+ML;cybersecurity+%C2%B7+web+%C2%B7+embedded+%C2%B7+data;and+everything+that+doesn%27t+exist+yet" alt="typing">
 </p>
 
 ## 🧭 What I build
